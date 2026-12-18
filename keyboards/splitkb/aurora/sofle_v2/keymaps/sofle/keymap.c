@@ -89,6 +89,15 @@ combo_t key_combos[] = {
     COMBO(gt, KC_GT)
 };
 
+uint16_t get_tapping_term(uint16_t keycode, keyrecord_t *record) {
+    switch (keycode) {
+        case LSFT_T(KC_BSPC):
+            return 120;
+        default:
+            return TAPPING_TERM;
+    }
+}
+
 bool get_hold_on_other_key_press(uint16_t keycode, keyrecord_t *record) {
     switch (keycode) {
         case LSFT_T(KC_BSPC):
