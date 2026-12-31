@@ -2,6 +2,7 @@
 
 // clang-format off
 // Left-hand home row mods
+#define HOME_A HYPR_T(KC_A)
 #define HOME_S LCTL_T(KC_S)
 #define HOME_D LGUI_T(KC_D)
 #define HOME_F LALT_T(KC_F)
@@ -117,11 +118,11 @@ bool get_hold_on_other_key_press(uint16_t keycode, keyrecord_t *record) {
 
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
     [BASE] = LAYOUT(
-            KC_EQL ,  KC_1        ,  KC_2   ,  KC_3   ,  KC_4  ,  KC_5           ,                                                  KC_6  ,  KC_7   ,  KC_8   ,  KC_9  ,  KC_0     ,  KC_MINS,
-            KC_TILD,  KC_Q        ,  KC_W   ,  KC_E   ,  KC_R  ,  KC_T           ,                                                  KC_Y  ,  KC_U   ,  KC_I   ,  KC_O  ,  KC_P     ,  KC_PIPE,
-            OS_MEH ,  HYPR_T(KC_A),  HOME_S ,  HOME_D ,  HOME_F,  KC_G           ,                                                  KC_H  ,  HOME_J ,  HOME_K ,  HOME_L,  HOME_SCLN,  KC_QUOT,
-            KC_GRV ,  KC_Z        ,  KC_X   ,  KC_C   ,  KC_V  ,  KC_B           ,  XXXXXXX         ,            XXXXXXX         ,  KC_N  ,  KC_M   ,  KC_COMM,  KC_DOT,  KC_SLSH  ,  KC_BSLS,
-                                     KC_LEFT,  KC_RGHT,  KC_TAB,  LSFT_T(KC_BSPC),  LT(SYMB, KC_ENT),            LT(ARRW, KC_ESC),  KC_SPC,  KC_RALT,  KC_DOWN,  KC_UP
+            KC_EQL ,  KC_1  ,  KC_2   ,  KC_3   ,  KC_4  ,  KC_5           ,                                                  KC_6  ,  KC_7   ,  KC_8   ,  KC_9  ,  KC_0     ,  KC_MINS,
+            KC_TILD,  KC_Q  ,  KC_W   ,  KC_E   ,  KC_R  ,  KC_T           ,                                                  KC_Y  ,  KC_U   ,  KC_I   ,  KC_O  ,  KC_P     ,  KC_PIPE,
+            OS_MEH ,  HOME_A,  HOME_S ,  HOME_D ,  HOME_F,  KC_G           ,                                                  KC_H  ,  HOME_J ,  HOME_K ,  HOME_L,  HOME_SCLN,  KC_QUOT,
+            KC_GRV ,  KC_Z  ,  KC_X   ,  KC_C   ,  KC_V  ,  KC_B           ,  XXXXXXX         ,            XXXXXXX         ,  KC_N  ,  KC_M   ,  KC_COMM,  KC_DOT,  KC_SLSH  ,  KC_BSLS,
+                               KC_LEFT,  KC_RGHT,  KC_TAB,  LSFT_T(KC_BSPC),  LT(SYMB, KC_ENT),            LT(ARRW, KC_ESC),  KC_SPC,  KC_RALT,  KC_DOWN,  KC_UP
             ),
 
     [SYMB] = LAYOUT(
