@@ -22,6 +22,7 @@ enum layers {
 enum custom_keycodes {
     EMAIL = SAFE_RANGE,
     ALIAS,
+    SYUSYUK,
     YOUTUBE_SPEED_DOWN,
     YOUTUBE_SPEED_UP
 };
@@ -36,6 +37,11 @@ bool process_record_user(uint16_t keycode, keyrecord_t *record) {
         case ALIAS:
             if (record->event.pressed) {
                 SEND_STRING("UnEmotioneD");
+            }
+            break;
+        case SYUSYUK:
+            if (record->event.pressed) {
+                SEND_STRING("tbtbr");
             }
             break;
         case YOUTUBE_SPEED_DOWN:
@@ -134,11 +140,11 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
             ),
 
     [UTIL] = LAYOUT(
-            XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX      , XXXXXXX      , XXXXXXX,                            XXXXXXX, XXXXXXX, XXXXXXX      , XXXXXXX     , XXXXXXX, XXXXXXX,
-            XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX      , XXXXXXX      , XXXXXXX,                            XXXXXXX, XXXXXXX, XXXXXXX      , XXXXXXX     , XXXXXXX, XXXXXXX,
-            XXXXXXX, XXXXXXX, XXXXXXX, LCTL(KC_PGUP), LCTL(KC_PGDN), XXXXXXX,                            XXXXXXX, KC_PSCR, LCTL(KC_PSCR), LCS(KC_PSCR), XXXXXXX, XXXXXXX,
-            XXXXXXX, XXXXXXX, XXXXXXX, XXXXXXX      , XXXXXXX      , XXXXXXX, XXXXXXX,          XXXXXXX, XXXXXXX, EMAIL  , ALIAS        , XXXXXXX     , XXXXXXX, XXXXXXX,
-                              XXXXXXX, XXXXXXX      , XXXXXXX      , _______, _______,          _______, _______, XXXXXXX, XXXXXXX      , XXXXXXX
+            XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,                               XXXXXXX,  XXXXXXX,  XXXXXXX      ,  XXXXXXX     ,  XXXXXXX,  XXXXXXX,
+            XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,                               XXXXXXX,  XXXXXXX,  XXXXXXX      ,  XXXXXXX     ,  XXXXXXX,  XXXXXXX,
+            XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,                               XXXXXXX,  KC_PSCR,  LCTL(KC_PSCR),  LCS(KC_PSCR),  XXXXXXX,  XXXXXXX,
+            XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,           XXXXXXX,  XXXXXXX,  EMAIL  ,  ALIAS        ,  SYUSYUK     ,  XXXXXXX,  XXXXXXX,
+                                XXXXXXX,  XXXXXXX,  XXXXXXX,  XXXXXXX,  _______,           _______,  XXXXXXX,  XXXXXXX,  XXXXXXX      ,  XXXXXXX
             ),
 
     [BOOT] = LAYOUT(
