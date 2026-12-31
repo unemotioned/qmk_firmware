@@ -11,9 +11,6 @@
 #define HOME_L LCTL_T(KC_L)
 #define HOME_SCLN LSFT_T(KC_SCLN)
 
-// HYPER == SHIFT, CTRL, GUI and ALT
-#define HYPER LCAG(KC_LSFT)
-
 enum layers {
     BASE,
     SYMB,
